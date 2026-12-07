@@ -3,6 +3,7 @@ title: 韓国でバカラ旅
 slug: korea1
 date: 2026-12-07
 tag: 遠征記
+description: 韓国にポーカーじゃなくて、バカラだけしてきたよ！！
 ---
 
 
